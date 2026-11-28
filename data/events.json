@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T21:47:40.202Z",
+  "generatedAt": "2026-11-28T20:42:57.836Z",
   "events": [
     {
       "chapter": "Singapore",
@@ -113,8 +113,8 @@
       "chapter": "Los Angeles",
       "region": "North America",
       "name": "Climate Night: Activity + Mixer #2",
-      "startAt": "2023-11-04T01:30:10.000Z",
-      "endAt": "2023-11-04T04:30:10.000Z",
+      "startAt": "2023-11-04T01:30:00.000Z",
+      "endAt": "2023-11-04T04:30:00.000Z",
       "timezone": "America/Los_Angeles",
       "coverUrl": "https://images.lumacdn.com/event-covers/lt/99a636f5-d3a5-4a11-8cd3-251aedbe3587",
       "location": "Truly LA, 216 S Alameda St, Los Angeles, CA 90012, USA",
@@ -201,8 +201,8 @@
       "chapter": "Los Angeles",
       "region": "North America",
       "name": "Climate Night: Activity + Mixer #3",
-      "startAt": "2024-02-09T02:30:22.474Z",
-      "endAt": "2024-02-09T05:30:22.474Z",
+      "startAt": "2024-02-09T02:30:00.000Z",
+      "endAt": "2024-02-09T05:30:00.000Z",
       "timezone": "America/Los_Angeles",
       "coverUrl": "https://images.lumacdn.com/event-covers/jh/93f7691a-790d-448c-a215-c2d475afbb56",
       "location": "The Hermosillo, 5125 York Blvd, Los Angeles, CA 90042, USA",
