@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:53:19.734Z",
+  "generatedAt": "2026-12-09T20:21:30.098Z",
   "events": [
     {
       "chapter": "Singapore",
@@ -166,22 +166,6 @@
       "source": "luma"
     },
     {
-      "chapter": "Seattle",
-      "region": "North America",
-      "name": "Climate Solutions for a Joyful Future",
-      "startAt": "2023-12-01T01:30:00.000Z",
-      "endAt": "2023-12-01T03:30:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "coverUrl": "https://images.lumacdn.com/event-covers/pt/d6431bd8-3916-4144-90df-c2557b8785f4",
-      "location": "Indigo Slate, 316 2nd Ave S, Seattle, WA 98104, USA",
-      "geo": {
-        "lat": 47.599535,
-        "lng": -122.331393
-      },
-      "url": "https://luma.com/76of6dld",
-      "source": "luma"
-    },
-    {
       "chapter": "Los Angeles",
       "region": "North America",
       "name": "🎁Climate Designers LA Zero Waste Regifting Exchange",
@@ -275,22 +259,6 @@
         "lng": -73.983233
       },
       "url": "https://luma.com/0mbnnabt",
-      "source": "luma"
-    },
-    {
-      "chapter": "Seattle",
-      "region": "North America",
-      "name": "Climate Design + Civic Engagement with Alex Tran",
-      "startAt": "2024-03-08T01:30:00.000Z",
-      "endAt": "2024-03-08T03:30:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "coverUrl": "https://images.lumacdn.com/event-covers/8d/2ca32a83-1d65-45b2-9d7b-32c2ee8702b8",
-      "location": "Indigo Slate, 316 2nd Ave S, Seattle, WA 98104, USA",
-      "geo": {
-        "lat": 47.599535,
-        "lng": -122.331393
-      },
-      "url": "https://luma.com/jzlphjr8",
       "source": "luma"
     },
     {
@@ -403,22 +371,6 @@
         "lng": -118.223995
       },
       "url": "https://luma.com/Climatedesignersla-2024-Q2-LASAN",
-      "source": "luma"
-    },
-    {
-      "chapter": "Seattle",
-      "region": "North America",
-      "name": "Climate Designers Outdoor Social",
-      "startAt": "2024-06-06T01:00:00.000Z",
-      "endAt": "2024-06-06T03:30:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "coverUrl": "https://images.lumacdn.com/event-covers/68/58f6f874-5caf-4d7d-aeeb-2ef94715c44d",
-      "location": "Volunteer Park Amphitheater, 1139-1157 Volunteer Park Rd, Seattle, WA 98102, USA",
-      "geo": {
-        "lat": 47.630361,
-        "lng": -122.317232
-      },
-      "url": "https://luma.com/og2o9jut",
       "source": "luma"
     },
     {
@@ -542,22 +494,6 @@
       "source": "luma"
     },
     {
-      "chapter": "Seattle",
-      "region": "North America",
-      "name": "Designing for Circularity with Circular Spring",
-      "startAt": "2024-09-27T00:30:00.000Z",
-      "endAt": "2024-09-27T03:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "coverUrl": "https://images.lumacdn.com/event-covers/a9/442f8dec-49fb-4899-9852-aa42389998ed",
-      "location": "1215 4th Ave 15th floor, Seattle, WA 98101, USA",
-      "geo": {
-        "lat": 47.6078,
-        "lng": -122.334718
-      },
-      "url": "https://luma.com/i5jscc69",
-      "source": "luma"
-    },
-    {
       "chapter": "Boston",
       "region": "North America",
       "name": "Get Out The Vote for Climate",
@@ -603,22 +539,6 @@
         "lng": -122.408288
       },
       "url": "https://luma.com/j4c8zto7",
-      "source": "luma"
-    },
-    {
-      "chapter": "Seattle",
-      "region": "North America",
-      "name": "End of Year Happy Hour: Let's Design 2025 Together!",
-      "startAt": "2024-12-13T02:00:00.000Z",
-      "endAt": "2024-12-13T04:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "coverUrl": "https://images.lumacdn.com/event-covers/tv/714c586b-0c09-45f4-a067-47179dff03b3",
-      "location": "Elysian Capitol Hill Brewery, 1221 E Pike St, Seattle, WA 98122, USA",
-      "geo": {
-        "lat": 47.613963,
-        "lng": -122.315851
-      },
-      "url": "https://luma.com/fi6fwlv3",
       "source": "luma"
     },
     {
@@ -718,18 +638,6 @@
       "source": "luma"
     },
     {
-      "chapter": "Seattle",
-      "region": "North America",
-      "name": "PNW Climate Week Brandathon Kickoff",
-      "startAt": "2025-03-19T02:30:00.000Z",
-      "endAt": "2025-03-19T03:30:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "coverUrl": "https://images.lumacdn.com/event-covers/eb/a9c73302-4f4b-4af6-b27f-7c59cc5dfca4.jpg",
-      "location": null,
-      "url": "https://luma.com/pr4vvq2h",
-      "source": "luma"
-    },
-    {
       "chapter": "Milan",
       "region": "Europe",
       "name": "Urban Regeneration: Living Cities, Thriving Communities",
@@ -744,18 +652,6 @@
         "lat": 45.4596128,
         "lng": 9.1910265
       }
-    },
-    {
-      "chapter": "Seattle",
-      "region": "North America",
-      "name": "PNW Climate Week Brandathon Awards Announcement",
-      "startAt": "2025-03-27T23:30:00.000Z",
-      "endAt": "2025-03-28T00:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "coverUrl": "https://images.lumacdn.com/event-covers/eb/a9c73302-4f4b-4af6-b27f-7c59cc5dfca4.jpg",
-      "location": null,
-      "url": "https://luma.com/suxupocx",
-      "source": "luma"
     },
     {
       "chapter": "Los Angeles",
@@ -1143,38 +1039,6 @@
         "lng": -122.399136
       },
       "url": "https://luma.com/4zdgg237",
-      "source": "luma"
-    },
-    {
-      "chapter": "Seattle",
-      "region": "North America",
-      "name": "Art Therapy in the Park: A Climate Collage Workshop",
-      "startAt": "2025-07-04T00:30:00.000Z",
-      "endAt": "2025-07-04T02:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "coverUrl": "https://images.lumacdn.com/event-covers/1a/73615259-cd3f-41cc-a38d-bee82d59b58e.gif",
-      "location": "Volunteer Park Amphitheater, 1139-1157 Volunteer Park Rd, Seattle, WA 98102, USA",
-      "geo": {
-        "lat": 47.630374,
-        "lng": -122.31724
-      },
-      "url": "https://luma.com/sywr3t66",
-      "source": "luma"
-    },
-    {
-      "chapter": "Seattle",
-      "region": "North America",
-      "name": "Sustainable Design + Innovation Idea Jam Mixer Mashup",
-      "startAt": "2025-07-18T00:30:00.000Z",
-      "endAt": "2025-07-18T02:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "coverUrl": "https://images.lumacdn.com/event-covers/52/b37c1a18-9f3c-48e3-ba40-a2b05ae1662d.png",
-      "location": "Chuck's Hop Shop Central District, 2001 E Union St, Seattle, WA 98122, USA",
-      "geo": {
-        "lat": 47.61271,
-        "lng": -122.305766
-      },
-      "url": "https://luma.com/a66wrdk6",
       "source": "luma"
     },
     {
@@ -2087,11 +1951,5 @@
       "source": "luma"
     }
   ],
-  "flaggedChapters": [
-    {
-      "name": "Philippines",
-      "region": "Asia",
-      "reason": "No calendar link on file yet."
-    }
-  ]
+  "flaggedChapters": []
 }

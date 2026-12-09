@@ -95,7 +95,7 @@ After secrets are set, use **Actions → Update events → Run workflow** to tes
 
 ## Current status (as of 2026-11-11)
 
-- **Milan (Humanitix) and Japan (Peatix) scraped** since 2026-11-11, on the site and in the Notion sync. Their 2026 past events were backfilled into Notion the same day. **Singapore (Eventbrite)** added the same day. Philippines still has no calendar link.
+- **Milan (Humanitix) and Japan (Peatix) scraped** since 2026-11-11, on the site and in the Notion sync. Their 2026 past events were backfilled into Notion the same day. **Singapore (Eventbrite)** added the same day. Seattle and Philippines were removed on 2026-12-09 (chapters offboarded).
 
 - **Backend (scraper + data + GitHub scrape job): done.** Host filtering on; Luma cover URLs stored as `coverUrl`. Since Oct 2026 the scraper sends a browser-compatible `User-Agent` (Luma started rejecting Node's default with a 429), and it exits with an error instead of overwriting `events.json` if every chapter fails.
 - **Notion sync: live in the Climate Designers workspace** (Event Tracking (automated)) as of 2026-11-02. Create-only; Category still manual. Place filled from platform coordinates for new rows (rows created before this, or with no exact pin, need it by hand).
@@ -111,4 +111,4 @@ Both paths are in play:
 
 ## Chapters not yet auto-scraped
 
-See the `manual`-source entries in `data/chapters.json` for current reasons (Philippines).
+None right now. A chapter with no scrapable calendar can be listed with `"source": "manual"` and a `"reason"` in `data/chapters.json`.

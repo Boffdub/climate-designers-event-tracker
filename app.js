@@ -38,7 +38,6 @@ function chapterGradient(chapter) {
     'Los Angeles': 'var(--los-angeles-chapter)',
     Milan: 'var(--milan-chapter)',
     'New York City': 'var(--new-york-chapter)',
-    Seattle: 'var(--seattle-chapter)',
     Singapore: 'var(--singapore-chapter)',
     Toronto: 'var(--toronto-chapter)',
   };

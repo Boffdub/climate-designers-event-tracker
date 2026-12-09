@@ -32,12 +32,13 @@ const NOTION_VERSION = '2022-06-28';
 const DEFAULT_DATABASE_ID = '3a30471deb0980bf975df71e7ede0c23'; // Event Tracker Test
 
 // Scraper chapter names → Notion "Chapter/Hub" select options (exact match required).
-// Chapters with no option (e.g. Seattle) leave Chapter/Hub blank.
+// Chapters with no option leave Chapter/Hub blank and log a warning.
 const CHAPTER_TO_NOTION = {
   'Bay Area': 'Bay Area Chapter',
   Bengaluru: 'Bengaluru Chapter',
   Boston: 'Boston Chapter',
   Chicago: 'Chicago Chapter',
+  Dubai: 'Dubai Chapter',
   Japan: 'Japan Chapter',
   'Los Angeles': 'Los Angeles Chapter',
   Milan: 'Milan Chapter',
@@ -155,6 +156,11 @@ function mapEventToNotionProperties(event) {
   const chapter = CHAPTER_TO_NOTION[event.chapter];
   if (chapter) {
     properties['Chapter/Hub'] = { select: { name: chapter } };
+  } else {
+    // "::warning::" makes GitHub Actions show this on the run's summary page.
+    console.warn(
+      `::warning::No Notion Chapter/Hub for "${event.chapter}" — "${event.name}" will have a blank chapter. Add it to CHAPTER_TO_NOTION.`
+    );
   }
 
   const format = mapFormat(event);
