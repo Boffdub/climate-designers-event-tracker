@@ -40,9 +40,14 @@ Each Luma chapter in `data/chapters.json` has `approvedHosts`. An event is kept 
 - Never commit `NOTION_TOKEN`. It lives in GitHub Actions secrets.
 - **Code style: single quotes, no formatter.** Brett's VS Code had format-on-save (Prettier) reformat whole files; `.vscode/settings.json` (local, uncommitted) turns it off here. If a diff shows mass quote/line-wrap changes, that's the formatter. Keep logic changes separate from style churn.
 
+## Offboarded chapters
+
+- **Seattle and Philippines were offboarded and removed on 2026-12-09** from `chapters.json` (so from the site and the Notion sync), along with Seattle's gradient. Neither had any 2026 events (Seattle's last was July 2025; Philippines never had a calendar), so they never had rows in the Notion tracker and aren't part of it. Don't re-add them unless Brett says a chapter is relaunching.
+- To offboard a chapter: remove it from `chapters.json`, its gradient from `style.css` + `chapterGradient()` in `app.js`, and its entry in `CHAPTER_TO_NOTION`. Existing Notion rows need deleting by hand (the integration can't delete).
+
 ## Chapter colors (public site)
 
-- Each chapter's card gradient is a `--<chapter>-chapter` variable in `style.css`, mapped by chapter name in `chapterGradient()` in `app.js`. A chapter missing from the map falls back to the NYC gradient. Every scraped chapter has one. (Seattle and Philippines were offboarded and removed on 2026-12-09.)
+- Each chapter's card gradient is a `--<chapter>-chapter` variable in `style.css`, mapped by chapter name in `chapterGradient()` in `app.js`. A chapter missing from the map falls back to the NYC gradient. Every scraped chapter has one.
 - The hex values come from the chapters' official brand gradients (Brett copies them from Figma). Don't suggest changing them, even when two look alike (e.g. Dubai and Bengaluru).
 - The site's gradients run top to bottom (no angle), unlike the diagonal ones in the official artwork. That's intentional; leave them as is.
 - `eventCardHtml()` passes the gradient as a CSS variable (`style="--chapter-gradient: …"`), not as an inline `background`, so CSS decides where it's painted. `style.css` uses `var(--chapter-gradient, var(--new-york-chapter))`. The calendar's event chip (`fc-event-custom`) still sets `background` inline; that's deliberate.
